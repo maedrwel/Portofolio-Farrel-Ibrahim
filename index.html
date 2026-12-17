@@ -1,188 +1,327 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Portfolio Farrel</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="Portofolio Muhammad Farrel Ibrahim — pelajar PPLG dengan minat pada pengembangan web, desain antarmuka, motion graphics, dan 3D modeling.">
+  <meta name="author" content="Muhammad Farrel Ibrahim">
+  <meta property="og:title" content="Muhammad Farrel Ibrahim — Portfolio">
+  <meta property="og:description" content="Portofolio pengembangan web, desain antarmuka, motion graphics, dan 3D modeling.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile-hero.webp">
+  <title>Muhammad Farrel Ibrahim — Portfolio</title>
+  <link rel="preload" as="image" href="assets/profile-hero.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Lewati navigasi</a>
 
-    <nav class="navbar">
-
-        <div class="logo">
-            M.Farrel<br>
-            Ibrahim
-        </div>
-
-        <div class="nav-menu">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </div>
-
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kembali ke halaman awal">MF<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+      <a href="#about">Tentang</a>
+      <a href="#projects">Proyek</a>
+      <a href="#certificates">Sertifikasi</a>
+      <a href="#creative">Karya Kreatif</a>
+      <a href="#experience">Pengalaman</a>
+      <a class="nav-contact" href="#contact">Kontak <span aria-hidden="true">↗</span></a>
     </nav>
+  </header>
 
-    <section class="hero" id="home">
-
-      <div class="hero-content">
-
-        <p class="greeting">Hi, I'm</p>
-
-        <h1>
-            Muhammad<br>
-            Farrel<br>
-            Ibrahim
-        </h1>
-
-        <p class="description">
-            Biasanya dipanggil Farrel, website ini saya buat untuk mengisi portofoliio saya, kalo mau tahu lebih lanjut bisa diklik tombol ( Read More )
-        </p>
-
-        <a href="#about" class="read-more">
-            Read More
-            <span>→</span>
-        </a>
-
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PORTOFOLIO SISWA · 2026—2029</p>
+        <p class="hero-kicker">Halo, saya</p>
+        <h1 id="hero-title">Muhammad<br>Farrel <span>Ibrahim.</span></h1>
+        <p class="hero-description">Pelajar kelas X PPLG yang tertarik pada pengembangan web, desain antarmuka, dan media visual.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Lihat proyek <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#about">Kenali saya <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-meta">SMK Skill Village Islamic School <span>·</span> PPLG</p>
       </div>
-
-      <div class="hero-image">
-
-         <div class="orange-shape"></div>
-
-         <div class="doodle"></div>
-
-         <img src="ChatGPT Image Sep 20, 2026, 09_23_20 AM.png" class="profile-photo">
-         <img src="Doodle.png" class="doodle">
-         <img src="Hand.png" class="hand">
-
+      <div class="hero-visual reveal" aria-label="Foto profil Farrel">
+        <div class="hero-frame"></div>
+        <div class="hero-index">01 <span>/</span> PORTFOLIO</div>
+        <img class="hero-photo" src="assets/profile-hero.webp" alt="Farrel mengenakan seragam formal dan memegang dokumen" width="1364" height="1153" fetchpriority="high" decoding="async">
       </div>
-
+      <a class="scroll-cue" href="#about"><span></span> Gulir untuk menjelajah</a>
     </section>
 
-    <section class="about" id="about">
-
-        <div class="about-container">
-
-            <div class="about-orange"></div>
-            <div class="about-orange2"></div>
-            <img src="Hi.png" class="about-hand">
-
-            <img src="Me.png" class="about-photo">
-
-            <h2 class="about-title">
-             About<br>
-             Me
-             </h2>
-
-            <div class="about-card">
-                
-                <div class="skills">
-                  
-                  
-                </div>
-
-                <div class="about-card2">
-                <h3>
-                    Halo, saya seorang pelajar<br>
-                    & Desainer kreatif
-                </h3>
-                <p class="about-description">
-                  Saya seorang pelajar di Sekolah SMK Skill Village,
-                  yang berfokus pada skill pemrograman. Saya memiliki
-                  hobi menulis, mendesain, editing video, menggambar,
-                  olahraga, dan hobi yang memiliki unsur seni atau sastra.
-                </p>
-
-                <div class="skills2">
-                  
-                    <h4>Keahlian & Tool</h4>
-                    
-                </div>
-
-
-                <div class="skill-list">
-
-                    <div class="skill">
-                        <img src="Canva.png" alt="Canva">
-                    </div>
-
-                    <div class="skill">
-                        <img src="Figma.png" alt="Figma">
-                    </div>
-
-                    <div class="skill">
-                        <img src="AM.png" alt="Alight Motion">
-                    </div>
-
-                    <div class="skill">
-                        <img src="VS.png" alt="VS Code">
-                    </div>
-
-                    
-
-                </div>
-            </div>
-
-
+    <section class="section section-about" id="about" aria-labelledby="about-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / PROFIL & BIODATA</p>
+          <h2 id="about-title">Tentang <span>saya.</span></h2>
+          <p class="section-intro">Membangun fondasi di bidang teknologi dan visual melalui pembelajaran, eksplorasi, dan proyek nyata.</p>
         </div>
 
-    </section>
+        <div class="about-grid">
+          <div class="about-portrait reveal">
+            <div class="portrait-caption"><span>MUHAMMAD FARREL IBRAHIM</span><span>GRADE X · PPLG</span></div>
+            <img src="assets/profile-about.webp" alt="Potret Farrel mengenakan jas organisasi" width="1254" height="1254" loading="lazy">
+          </div>
+          <div class="about-content reveal">
+            <p class="lead">Saya adalah pelajar di <strong>SMK Skill Village Islamic School</strong>, jurusan Pengembangan Perangkat Lunak dan Gim (PPLG).</p>
+            <p class="body-copy">Minat saya berada pada pengembangan web, antarmuka digital, pengalaman interaktif, dan media visual. Saya senang mempelajari teknologi sekaligus mengembangkan ide menjadi karya digital.</p>
 
-    <section class="contact" id="contact">
-
-        <div class="contact-container">
-
-            <div class="contact-orange"></div>
-
-            <img src="Doodle.png" class="contact-doodle">
-
-            <img src="Me.png" class="contact-photo">
-
-            <div class="contact-dots"></div>
-
-            <div class="contact-card">
-
-                <h2>
-                  Tinggalkan Pesan
-                </h2>
-
-                <form action="" class="contact-form">
-
-                    <label for="">Nama Lengkap</label>
-                    <input type="text" placeholder="Nama Lenkap Kamu">
-
-                    <label for="">Alamat Email</label>
-                    <input type="email" placeholder="Nama@gmail.com">
-
-                    <label for="">Pesan</label>
-                    <textarea placeholder="Tuliskan Pesan & Ide mu Disini"></textarea>
-
-                    <button type="submit">Kirim</button>
-
-                </form>
+            <div class="education-block">
+              <h3>Riwayat pendidikan</h3>
+              <ol class="education-list">
+                <li><span class="education-number">01</span><div><strong>MI Baitussalam</strong><small>Pendidikan dasar</small></div></li>
+                <li><span class="education-number">02</span><div><strong>SMPIT Al-Izzah Setu</strong><small>Pendidikan menengah pertama</small></div></li>
+                <li><span class="education-number">03</span><div><strong>SMK Skill Village Islamic School</strong><small>PPLG · 2026—2029</small></div></li>
+              </ol>
             </div>
-
-            <div class="contact-card2"></div>
-    
+          </div>
         </div>
 
-        <h1 class="contact-title">
-            Contact <br>
-            Me
-        </h1> 
-        
-        <p class="contact-description">
-            Punya projek atau ingin 
-            berdiskusi? <br>
-            kirimkan pesan mu!
-        </p>
-
+        <div class="skills-area reveal">
+          <div class="skills-heading">
+            <div><p class="eyebrow">KOMPETENSI</p><h3>Skills & tools</h3></div>
+            <p>Keterampilan yang terus dikembangkan melalui kegiatan belajar dan pengerjaan proyek.</p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Soft skills</h4>
+              <div class="tag-list">
+                <span>Public Speaking</span><span>Teamwork</span><span>Time Management</span>
+                <span>Communication</span><span>Creative Thinking</span><span>Project Management</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Development</h4>
+              <div class="tag-list">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span>
+                <span>PostgreSQL</span><span>JWT</span><span>Roblox Studio</span>
+              </div>
+            </div>
+            <div class="skill-group tools-group">
+              <h4>Creative tools</h4>
+              <div class="tool-list">
+                <div class="tool-item"><img src="assets/tool-canva.webp" alt="Canva" loading="lazy"><span>Canva</span></div>
+                <div class="tool-item tool-text"><span class="tool-monogram">Ef</span><span>EffectCraft</span></div>
+                <div class="tool-item tool-text"><span class="tool-monogram">3D</span><span>Blender</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <script src="script.js"></script>
+    <section class="section section-projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / KEAHLIAN KEJURUAN</p>
+          <h2 id="projects-title">Proyek <span>pilihan.</span></h2>
+          <p class="section-intro">Pengembangan aplikasi web, game edukatif, dan perancangan antarmuka melalui proyek individu maupun kolaboratif.</p>
+        </div>
+
+        <article class="project-card project-featured reveal">
+          <div class="project-media media-placeholder" role="img" aria-label="Placeholder screenshot aplikasi Management Tugas">
+            <span class="placeholder-label">PLACEHOLDER · SCREENSHOT APLIKASI</span>
+            <strong>Management<br>Tugas</strong>
+            <small>Ganti area ini dengan screenshot dashboard atau tampilan aplikasi.</small>
+            <span class="placeholder-corner">01</span>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">PERSONAL PROJECT</span><span class="status status-complete">Selesai</span></div>
+            <h3>Management Tugas</h3>
+            <p class="project-description">Aplikasi web personal untuk membantu mengelola banyak tugas dalam satu alur yang terstruktur.</p>
+            <div class="project-details">
+              <div><h4>Peran & pengguna</h4><p>Dikembangkan secara mandiri dengan dua tipe pengguna: Owner dan User.</p></div>
+              <div><h4>Fitur</h4><p>Manajemen tugas, user management, laporan, dan reminder.</p></div>
+            </div>
+            <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Neon / PostgreSQL</span><span>JWT</span></div>
+            <a class="project-link" href="https://task-management-theta-six.vercel.app/#/login" target="_blank" rel="noopener noreferrer">Buka demo aplikasi <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card project-reverse reveal">
+          <div class="project-media media-placeholder media-dark" role="img" aria-label="Placeholder screenshot game CLEAN CITY">
+            <span class="placeholder-label">PLACEHOLDER · SCREENSHOT GAME</span>
+            <strong>CLEAN<br>CITY</strong>
+            <small>Ganti area ini dengan screenshot map, UI, atau gameplay Roblox.</small>
+            <span class="placeholder-corner">02</span>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">GROUP PROJECT</span><span class="status status-progress">Dalam pengembangan</span></div>
+            <h3>CLEAN CITY</h3>
+            <p class="project-description">Game edukatif pengelolaan sampah berbasis Roblox yang dikerjakan bersama tim.</p>
+            <div class="project-details">
+              <div><h4>Kontribusi saya</h4><p>Map dan lingkungan permainan, UI, scripting, serta sebagian gameplay system.</p></div>
+              <div><h4>Tiga peran</h4><p>Pemulung, Petani, dan Pembakar. Ketiganya sudah dapat dimainkan.</p></div>
+            </div>
+            <div class="project-stack"><span>Roblox Studio</span><span>Luau</span><span>UI Design</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media media-placeholder" role="img" aria-label="Placeholder screenshot desain website MaedMovie">
+            <span class="placeholder-label">PLACEHOLDER · SCREENSHOT WEBSITE</span>
+            <strong>Maed<br>Movie</strong>
+            <small>Ganti area ini dengan screenshot halaman utama dan kartu film.</small>
+            <span class="placeholder-corner">03</span>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">FRONTEND CONCEPT</span><span class="status status-design">Desain selesai</span></div>
+            <h3>MaedMovie</h3>
+            <p class="project-description">Perancangan antarmuka website eksplorasi film untuk menampilkan film populer dan konten pilihan.</p>
+            <div class="project-details">
+              <div><h4>Yang sudah dikerjakan</h4><p>Desain frontend menggunakan HTML, CSS, dan JavaScript.</p></div>
+              <div><h4>Status implementasi</h4><p>Fitur interaktif dan integrasi sistem belum dikembangkan.</p></div>
+            </div>
+            <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-certificates" id="certificates" aria-labelledby="certificates-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / SERTIFIKASI KEJURUAN</p>
+          <h2 id="certificates-title">Sertifikasi <span>kompetensi.</span></h2>
+          <p class="section-intro">Dokumentasi sertifikasi uji kompetensi tingkat dasar dari Skillage Academy.</p>
+        </div>
+        <div class="certificate-grid">
+          <article class="certificate-card reveal">
+            <div class="certificate-placeholder media-placeholder" role="img" aria-label="Placeholder gambar sertifikat Front-End Developer"><span class="placeholder-label">PLACEHOLDER · SERTIFIKAT</span><strong>Front-End<br>Developer</strong><small>Masukkan gambar sertifikat asli di sini.</small></div>
+            <div class="certificate-meta"><span>14 OKTOBER 2026</span><span>01 / 02</span></div>
+            <h3>Front-End Developer</h3><p>Tingkat Dasar · Skillage Academy</p>
+          </article>
+          <article class="certificate-card reveal">
+            <div class="certificate-placeholder media-placeholder" role="img" aria-label="Placeholder gambar sertifikat UI/UX Designer"><span class="placeholder-label">PLACEHOLDER · SERTIFIKAT</span><strong>UI/UX<br>Designer</strong><small>Masukkan gambar sertifikat asli di sini.</small></div>
+            <div class="certificate-meta"><span>14 OKTOBER 2026</span><span>02 / 02</span></div>
+            <h3>UI/UX Designer</h3><p>Tingkat Dasar · Skillage Academy</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-creative" id="creative" aria-labelledby="creative-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / KOMPETENSI PENDUKUNG IT & DKV</p>
+          <h2 id="creative-title">Karya <span>kreatif.</span></h2>
+          <p class="section-intro">Pengembangan keterampilan visual melalui motion graphics, pemodelan 3D, dan eksplorasi desain digital.</p>
+        </div>
+
+        <div class="subsection-heading reveal"><div><p class="eyebrow">MOTION GRAPHICS</p><h3>EffectCraft</h3></div><p>Empat karya motion graphics.</p></div>
+        <div class="work-grid motion-grid">
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER VIDEO</span><strong>Introduction</strong><small>Masukkan thumbnail atau video karya.</small></div><div class="work-caption"><h4>Introduction</h4><span>8,28 detik</span></div></article>
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER VIDEO</span><strong>Typography<br>Vintage</strong><small>Masukkan thumbnail atau video karya.</small></div><div class="work-caption"><h4>Typography Vintage</h4><span>47,85 detik</span></div></article>
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER VIDEO</span><strong>GFX<br>Manipulasi 01</strong><small>Masukkan thumbnail atau video karya.</small></div><div class="work-caption"><h4>GFX Manipulasi 01</h4><span>27,84 detik</span></div></article>
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER VIDEO</span><strong>GFX<br>Manipulasi 02</strong><small>Masukkan thumbnail atau video karya.</small></div><div class="work-caption"><h4>GFX Manipulasi 02</h4><span>25,96 detik</span></div></article>
+        </div>
+
+        <div class="subsection-heading subsection-spaced reveal"><div><p class="eyebrow">3D MODELING</p><h3>Blender</h3></div><p>Dua render model 3D orisinal.</p></div>
+        <div class="work-grid three-d-grid">
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER · RENDER 3D</span><strong>Low-poly<br>Car</strong><small>Masukkan render model mobil.</small></div><div class="work-caption"><h4>Model mobil low-poly</h4><span>Blender</span></div></article>
+          <article class="work-card reveal"><div class="work-placeholder media-placeholder"><span class="placeholder-label">PLACEHOLDER · RENDER 3D</span><strong>Low-poly<br>Houses</strong><small>Masukkan render tiga model rumah.</small></div><div class="work-caption"><h4>Model rumah low-poly</h4><span>Blender</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-character" id="character" aria-labelledby="character-title">
+      <div class="section-shell character-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">05 / CHARACTER BUILDING & KEPESANTRENAN</p>
+          <h2 id="character-title">Pengembangan <span>karakter.</span></h2>
+          <p class="section-intro">Pengalaman dan dokumentasi kegiatan yang mendukung pembentukan karakter, kedisiplinan, serta tanggung jawab selama masa pendidikan.</p>
+        </div>
+        <div class="character-placeholder media-placeholder reveal" role="img" aria-label="Placeholder dokumentasi kegiatan Character Building dan Kepesantrenan">
+          <span class="placeholder-label">PLACEHOLDER · DOKUMENTASI KEGIATAN</span>
+          <strong>Character Building<br>& Kepesantrenan</strong>
+          <small>Tambahkan dokumentasi kegiatan atau pencapaian yang relevan.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-life" id="life-skills" aria-labelledby="life-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">06 / LIFE SKILL</p>
+          <h2 id="life-title">Keterampilan <span>personal.</span></h2>
+          <p class="section-intro">Keterampilan yang mendukung proses pembelajaran, kolaborasi, komunikasi, dan pengembangan proyek.</p>
+        </div>
+        <div class="life-skill-grid reveal">
+          <div class="life-skill"><span>01</span><strong>Public Speaking</strong></div>
+          <div class="life-skill"><span>02</span><strong>Teamwork</strong></div>
+          <div class="life-skill"><span>03</span><strong>Communication</strong></div>
+          <div class="life-skill"><span>04</span><strong>Time Management</strong></div>
+          <div class="life-skill"><span>05</span><strong>Project Management</strong></div>
+          <div class="life-skill"><span>06</span><strong>Creative Thinking</strong></div>
+        </div>
+        <div class="application-grid">
+          <article class="application-card reveal"><p class="eyebrow">PENERAPAN DALAM PROYEK</p><h3>Kolaborasi & pengelolaan</h3><p>Teamwork dan project management diterapkan dalam pengerjaan CLEAN CITY melalui koordinasi tim dan pengelolaan tugas. Creative thinking digunakan dalam perancangan UI dan karya visual.</p></article>
+          <article class="application-card application-light reveal"><p class="eyebrow">PENGEMBANGAN PERSONAL</p><h3>Komunikasi & disiplin diri</h3><p>Public speaking, communication, dan time management terus dikembangkan melalui kegiatan pembelajaran, koordinasi, dan presentasi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-language" id="language" aria-labelledby="language-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">07 / KOMPETENSI BAHASA</p>
+          <h2 id="language-title">Bahasa & <span>komunikasi.</span></h2>
+          <p class="section-intro">Tingkat kemahiran bahasa berdasarkan penilaian mandiri.</p>
+        </div>
+        <div class="language-grid">
+          <article class="language-card language-primary reveal"><span class="language-code">ID</span><h3>Bahasa Indonesia</h3><p class="language-level">Lancar</p><span class="language-note">Penggunaan umum</span></article>
+          <article class="language-card reveal"><span class="language-code">EN</span><h3>Bahasa Inggris</h3><p class="language-level">Menengah</p><dl><div><dt>Membaca</dt><dd>Lancar</dd></div><div><dt>Berbicara</dt><dd>Menengah</dd></div></dl></article>
+          <article class="language-card reveal"><span class="language-code">AR</span><h3>Bahasa Arab</h3><p class="language-level">Lancar</p><dl><div><dt>Qira'ah · Membaca</dt><dd>Lancar</dd></div><div><dt>Kalam · Berbicara</dt><dd>Lancar</dd></div></dl></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">08 / SOSIAL KULTURAL & DATA PENDUKUNG</p>
+          <h2 id="experience-title">Pengalaman <span>organisasi.</span></h2>
+          <p class="section-intro">Pengalaman dalam organisasi siswa dan media pelajar melalui kegiatan bahasa, literasi, dokumentasi, serta publikasi kreatif.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-card reveal">
+            <div class="experience-date">2025—2026</div>
+            <div class="experience-main"><p class="eyebrow">ANGGOTA</p><h3>OSIS Bahasa</h3><p class="experience-org">SMPIT Al-Izzah Setu</p><p>Mencatat kosakata harian, mendukung praktik bahasa Arab dan Inggris, serta membantu menegakkan aturan berbahasa sesuai ketentuan.</p></div>
+            <span class="experience-number">01</span>
+          </article>
+          <article class="experience-card reveal">
+            <div class="experience-date">2026—Sekarang</div>
+            <div class="experience-main"><p class="eyebrow">CO-FOUNDER & SECRETARY</p><h3>Aksara Media</h3><p class="experience-org">Forum media siswa · Salah satu dari tiga pendiri</p><p>Forum yang menjadi ruang bagi jurnalistik, penulisan, podcast dan broadcasting, literasi, dokumentasi, desain, serta publikasi digital.</p><p class="role-note"><strong>Peran sekretaris:</strong> mencatat pengumuman, rapat penting, dan diskusi.</p></div>
+            <span class="experience-number">02</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2 id="contact-title">Mari <span>terhubung.</span></h2>
+          <p class="section-intro">Punya pertanyaan, ingin berdiskusi, atau melihat lebih jauh karya saya? Hubungi melalui kanal berikut.</p>
+        </div>
+        <div class="contact-panel reveal">
+          <a class="contact-item" href="mailto:moerel312@gmail.com"><span><small>EMAIL</small><strong>moerel312@gmail.com</strong></span><span aria-hidden="true">↗</span></a>
+          <a class="contact-item" href="https://github.com/maedrwel" target="_blank" rel="noopener noreferrer"><span><small>GITHUB</small><strong>github.com/maedrwel</strong></span><span aria-hidden="true">↗</span></a>
+          <a class="contact-item" href="https://instagram.com/rwelvmny" target="_blank" rel="noopener noreferrer"><span><small>INSTAGRAM</small><strong>@rwelvmny</strong></span><span aria-hidden="true">↗</span></a>
+          <button class="copy-email" type="button" data-email="moerel312@gmail.com">Salin alamat email <span aria-hidden="true">⎘</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-inner"><a class="brand" href="#home">MF<span>.</span></a><p>© 2026 Muhammad Farrel Ibrahim. Dibuat sebagai portofolio pembelajaran.</p><a href="#home">Kembali ke atas ↑</a></div>
+  </footer>
 </body>
 </html>
