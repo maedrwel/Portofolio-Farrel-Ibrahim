@@ -81,6 +81,94 @@
         }, 2200);
       });
     }
+
+    const lifeSkillGrid = document.querySelector('.life-skill-grid');
+    const featuredSkill = document.querySelector('.life-skill-featured');
+    const skillDialog = document.querySelector('#public-speaking-dialog');
+
+    if (lifeSkillGrid && featuredSkill) {
+      featuredSkill.addEventListener('mouseenter', () => {
+        lifeSkillGrid.classList.add('is-focusing');
+      });
+      featuredSkill.addEventListener('mouseleave', () => {
+        if (!featuredSkill.classList.contains('is-active')) {
+          lifeSkillGrid.classList.remove('is-focusing');
+        }
+      });
+      featuredSkill.addEventListener('focus', () => {
+        lifeSkillGrid.classList.add('is-focusing');
+      });
+      featuredSkill.addEventListener('blur', () => {
+        if (!featuredSkill.classList.contains('is-active')) {
+          lifeSkillGrid.classList.remove('is-focusing');
+        }
+      });
+    }
+
+    if (featuredSkill && skillDialog) {
+      const closeButton = skillDialog.querySelector('.skill-dialog-close');
+      featuredSkill.addEventListener('click', () => {
+        featuredSkill.classList.add('is-active');
+        lifeSkillGrid.classList.remove('is-focusing');
+        skillDialog.showModal();
+      });
+      closeButton?.addEventListener('click', () => {
+        skillDialog.close();
+        featuredSkill.classList.remove('is-active');
+      });
+      skillDialog.addEventListener('click', (event) => {
+        if (event.target === skillDialog) {
+          skillDialog.close();
+          featuredSkill.classList.remove('is-active');
+        }
+      });
+      skillDialog.addEventListener('close', () => {
+        featuredSkill.classList.remove('is-active');
+      });
+    }
+
+    const languageGrid = document.querySelector('.language-grid');
+    const languageTriggers = document.querySelectorAll('.language-trigger');
+
+    languageTriggers.forEach((trigger) => {
+      const dialog = document.getElementById(trigger.getAttribute('aria-controls'));
+      if (!dialog || !languageGrid) return;
+
+      const closeButton = dialog.querySelector('.skill-dialog-close');
+      const clearFocus = () => {
+        trigger.classList.remove('is-focused');
+        if (!languageGrid.querySelector('.language-trigger.is-focused, .language-trigger.is-active')) {
+          languageGrid.classList.remove('is-focusing');
+        }
+      };
+
+      trigger.addEventListener('mouseenter', () => {
+        languageGrid.classList.add('is-focusing');
+        trigger.classList.add('is-focused');
+      });
+      trigger.addEventListener('mouseleave', clearFocus);
+      trigger.addEventListener('focus', () => {
+        languageGrid.classList.add('is-focusing');
+        trigger.classList.add('is-focused');
+      });
+      trigger.addEventListener('blur', clearFocus);
+      trigger.addEventListener('click', () => {
+        trigger.classList.remove('is-focused');
+        trigger.classList.add('is-active');
+        languageGrid.classList.add('is-focusing');
+        dialog.showModal();
+      });
+      closeButton?.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        trigger.classList.remove('is-active', 'is-focused');
+        if (!languageGrid.querySelector('.language-trigger.is-focused, .language-trigger.is-active')) {
+          languageGrid.classList.remove('is-focusing');
+        }
+      });
+    });
   };
 
   if (document.readyState === 'loading') {

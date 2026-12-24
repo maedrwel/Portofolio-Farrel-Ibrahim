@@ -12,20 +12,11 @@ Buka `index.html` di browser. Untuk pengalaman lebih konsisten, gunakan ekstensi
 2. Pastikan `index.html`, `style.css`, `script.js`, dan folder `assets/` berada pada level yang sama.
 3. Di pengaturan repository, pilih branch dan folder root sebagai sumber GitHub Pages.
 
-## Mengganti placeholder media
+## Media portofolio
 
-Cari elemen dengan kelas `media-placeholder` di `index.html`. Ganti blok placeholder tersebut dengan elemen `<img>` atau `<video>` dan arahkan `src` ke file dokumentasi asli di folder `assets/`.
+Folder `assets/` berisi screenshot proyek, sertifikat asli, render Blender, dan empat video motion graphics yang ditampilkan langsung di halaman. Video disimpan sebagai MP4 terkompresi agar ukurannya sesuai batas unggahan GitHub biasa.
 
-Placeholder yang tersedia:
-- Management Tugas: screenshot aplikasi.
-- CLEAN CITY: screenshot map, UI, atau gameplay.
-- MaedMovie: screenshot halaman website.
-- Sertifikasi: gambar dua sertifikat.
-- Motion graphics: thumbnail atau video empat karya.
-- 3D modeling: dua render.
-- Character Building & Kepesantrenan: dokumentasi kegiatan yang relevan.
-
-Foto profil yang digunakan adalah foto yang diberikan oleh pemilik portofolio. Tidak ada foto proyek atau sertifikat rekaan.
+Dokumentasi kegiatan Character Building & Kepesantrenan masih menggunakan placeholder. Untuk mengganti media, simpan file di `assets/` lalu perbarui atribut `src` terkait di `index.html`.
 
 ## Catatan
 
